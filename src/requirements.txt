@@ -1,0 +1,6 @@
+# Runtime dependencies installed by `sam build` into both Lambda functions.
+aws-lambda-powertools[tracer]>=3.0,<4
+pydantic>=2.7,<3
+# The managed runtime ships boto3, but Converse features used here (cachePoint,
+# outputConfig, guardContent) need a recent botocore, so pin a floor explicitly.
+boto3>=1.42
