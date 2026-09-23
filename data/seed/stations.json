@@ -1,0 +1,13 @@
+[
+  {"station_id": "ST-001", "name": "Puerta del Sol", "district": "Centro", "address": "Plaza de la Puerta del Sol 1", "bikes_classic": 8, "bikes_electric": 4, "docks_free": 6, "status": "ACTIVE"},
+  {"station_id": "ST-002", "name": "Plaza Mayor", "district": "Centro", "address": "Calle Mayor 30", "bikes_classic": 2, "bikes_electric": 0, "docks_free": 14, "status": "ACTIVE"},
+  {"station_id": "ST-003", "name": "Opera", "district": "Centro", "address": "Plaza de Isabel II 2", "bikes_classic": 0, "bikes_electric": 1, "docks_free": 15, "status": "ACTIVE"},
+  {"station_id": "ST-010", "name": "Retiro - Puerta de Alcala", "district": "Retiro", "address": "Plaza de la Independencia 3", "bikes_classic": 10, "bikes_electric": 6, "docks_free": 4, "status": "ACTIVE"},
+  {"station_id": "ST-011", "name": "Retiro - Estanque", "district": "Retiro", "address": "Paseo de Fernan Nunez 12", "bikes_classic": 5, "bikes_electric": 3, "docks_free": 12, "status": "ACTIVE"},
+  {"station_id": "ST-012", "name": "Atocha", "district": "Retiro", "address": "Avenida Ciudad de Barcelona 2", "bikes_classic": 0, "bikes_electric": 0, "docks_free": 0, "status": "MAINTENANCE"},
+  {"station_id": "ST-020", "name": "Glorieta de Bilbao", "district": "Chamberi", "address": "Glorieta de Bilbao 5", "bikes_classic": 7, "bikes_electric": 2, "docks_free": 9, "status": "ACTIVE"},
+  {"station_id": "ST-021", "name": "Plaza de Olavide", "district": "Chamberi", "address": "Plaza de Olavide 8", "bikes_classic": 3, "bikes_electric": 5, "docks_free": 10, "status": "ACTIVE"},
+  {"station_id": "ST-030", "name": "Goya", "district": "Salamanca", "address": "Calle de Goya 45", "bikes_classic": 6, "bikes_electric": 2, "docks_free": 8, "status": "ACTIVE"},
+  {"station_id": "ST-040", "name": "Matadero", "district": "Arganzuela", "address": "Plaza de Legazpi 8", "bikes_classic": 9, "bikes_electric": 7, "docks_free": 4, "status": "ACTIVE"},
+  {"station_id": "ST-050", "name": "Templo de Debod", "district": "Moncloa", "address": "Calle de Ferraz 1", "bikes_classic": 4, "bikes_electric": 4, "docks_free": 12, "status": "ACTIVE"}
+]

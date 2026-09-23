@@ -1,0 +1,34 @@
+# SAM CLI configuration. Contains no account ids, bucket names or credentials:
+# `resolve_s3 = true` lets SAM create/reuse its own managed artifacts bucket,
+# and credentials come from your local AWS profile at deploy time.
+version = 0.1
+
+[default.global.parameters]
+stack_name = "bicivento-chatbot"
+region = "eu-west-1"
+
+[default.build.parameters]
+cached = true
+parallel = true
+
+[default.validate.parameters]
+lint = true
+
+[default.deploy.parameters]
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+fail_on_empty_changeset = false
+resolve_s3 = true
+s3_prefix = "bicivento-chatbot"
+parameter_overrides = [
+  "ModelId=eu.anthropic.claude-opus-5",
+  "ModelEffort=medium",
+  "RetrievalMode=s3-embeddings",
+  "EnableGuardrail=true",
+]
+
+[default.local_invoke.parameters]
+env_vars = "events/env.json"
+
+[default.delete.parameters]
+no_prompts = false

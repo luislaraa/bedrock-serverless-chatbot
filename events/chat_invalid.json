@@ -1,0 +1,30 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /chat",
+  "rawPath": "/chat",
+  "rawQueryString": "",
+  "headers": {
+    "content-type": "application/json",
+    "host": "example.execute-api.eu-west-1.amazonaws.com"
+  },
+  "requestContext": {
+    "accountId": "anonymous",
+    "apiId": "exampleapi",
+    "domainName": "example.execute-api.eu-west-1.amazonaws.com",
+    "domainPrefix": "example",
+    "http": {
+      "method": "POST",
+      "path": "/chat",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "203.0.113.10",
+      "userAgent": "curl/8.0"
+    },
+    "requestId": "local-request-id",
+    "routeKey": "POST /chat",
+    "stage": "$default",
+    "time": "23/Sep/2026:10:00:00 +0000",
+    "timeEpoch": 1790157600000
+  },
+  "isBase64Encoded": false,
+  "body": "{\"message\": \"\"}"
+}
